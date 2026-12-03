@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/RockefellerArchiveCenter/library.rockarch.org/compare/v1.1.5...v1.1.6) (2026-12-03)
+
+
+### Bug Fixes
+
+* update reading room hours in footer ([d2c0e79](https://github.com/RockefellerArchiveCenter/library.rockarch.org/commit/d2c0e798b0c011d1297b10945a34e4548dd1a17a))
+
 ## [1.1.5](https://github.com/RockefellerArchiveCenter/library.rockarch.org/compare/v1.1.4...v1.1.5) (2026-11-09)
 
 
